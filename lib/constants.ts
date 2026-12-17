@@ -4,7 +4,7 @@ export const X_USERNAME = "_akkal_dhami";
 
 export const LINKEDIN_USERNAME = "akkal-dhami";
 
-export const PORTFOLIO_URL = "https://akkal.vercel.app";
+export const PORTFOLIO_URL = "https://akkal.me";
 
 export const GITHUB_URL = `https://github.com/${GITHUB_USERNAME}`;
 
@@ -17,9 +17,9 @@ export const DAILY_DEV_URL = `https://app.daily.dev/${DAILY_DEV_USERNAME}`;
 
 export const EMAIL = "dhamiakkal21@gmail.com";
 
-export const SECONDARY_EMAIL = "aavashdhami21@gmail.com";
+export const SECONDARY_EMAIL = "example@gmail.com";
 
-export const PHONE = "+977 9828122071";
+export const PHONE = "+977 9876543210";
 
 export const NAME = "Akkal Dhami";
 
